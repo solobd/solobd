@@ -1,8 +1,6 @@
 <div align="center">
 
-# 👨‍💻 Md Golam Rasul
-
-### Android & Backend Software Developer · Syntax Studio BD 🇧🇩
+<img src="banner.svg" width="100%" alt="Md Golam Rasul — Syntax Studio BD" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=5B21B6&center=true&vCenter=true&width=620&lines=Building+Android+apps+with+Java+%26+XML;PHP+%2F+MySQL+backend+systems;APIs%2C+payments+%26+automation;Clean+logic.+Secure+code.+Real+products.)](https://github.com/solobd)
 
@@ -28,7 +26,8 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| 📝 [**Personal Notes**](https://solobd.github.io/Personal-Notes/) | Private, offline-first notes app with voice notes, PIN/biometric lock, and AES-256 encrypted backup to your own Google Drive | Java, XML, Room, WorkManager |
+| 📝 [**Personal Notes**](https://solobd.github.io/Personal-Notes/) ([⬇️ Download v1.0.0](https://solobd.github.io/Personal-Notes/PersonalNotes-v1.0.0.apk)) | Private, offline-first notes app with voice notes, PIN/biometric lock, and AES-256 encrypted backup to your own Google Drive | Java, XML, Room, WorkManager |
+| 🏫 [**Biddalok**](https://github.com/solobd/Biddalok) | Offline-first school/madrasah/college management ERP for Bangladesh — 416 tests, Electron desktop + PWA | React, TypeScript, Vite, Electron |
 | 💸 [**MY PAY**](https://github.com/solobd/MY-PAY) | bKash/Nagad SMS collection app with HMAC-SHA256 authenticated server upload | Java, XML, SQLite, PHP API |
 | ⬇️ [**All Downloader**](https://github.com/solobd/All-Downloader) | Android media downloader app | Java, XML |
 | 🐟 [**Fish Sales Accounting**](https://github.com/solobd/Fish-Sales-Accounting) | Bengali fish-weighing and sales accounting calculator | Java, XML |
@@ -74,6 +73,14 @@
 
 ---
 
+## 🧰 Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,php,python,cpp,html,css,tailwind,js,mysql,sqlite,androidstudio,git,github,linux&perline=7" alt="Tech stack" />
+</div>
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -83,6 +90,10 @@
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=solobd&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=solobd&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" width="100%" />
 </div>
 
 ---

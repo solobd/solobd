@@ -1,34 +1,55 @@
-<svg width="1200" height="340" viewBox="0 0 1200 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Md Golam Rasul - Syntax Studio BD">
+<svg width="1200" height="360" viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Md Golam Rasul - Syntax Studio BD">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2e1065"/>
-      <stop offset="0.55" stop-color="#5b21b6"/>
-      <stop offset="1" stop-color="#1478ff"/>
+      <stop offset="0" stop-color="#1b0533">
+        <animate attributeName="stop-color" values="#1b0533;#2e1065;#1b0533" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.55" stop-color="#5b21b6">
+        <animate attributeName="stop-color" values="#5b21b6;#7c3aed;#5b21b6" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#1478ff">
+        <animate attributeName="stop-color" values="#1478ff;#06b6d4;#1478ff" dur="8s" repeatCount="indefinite"/>
+      </stop>
     </linearGradient>
     <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ffd25a"/>
       <stop offset="1" stop-color="#ff9d5c"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.85" cy="0.15" r="0.7">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.75">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.30"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1200" height="340" fill="url(#bg)"/>
-  <rect width="1200" height="340" fill="url(#glow)"/>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#glow)"/>
+  <!-- floating particles -->
+  <g fill="#ffffff">
+    <circle cx="120" cy="300" r="3" opacity="0.5"><animate attributeName="cy" values="300;250;300" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.5;0.1;0.5" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="330" cy="60" r="2.5" opacity="0.6"><animate attributeName="cy" values="60;110;60" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0.15;0.6" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="560" cy="320" r="2" opacity="0.5"><animate attributeName="cy" values="320;270;320" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="50" r="3" opacity="0.45"><animate attributeName="cy" values="50;95;50" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.45;0.1;0.45" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="300" r="2.5" opacity="0.55"><animate attributeName="cy" values="300;245;300" dur="6.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="180" r="2" opacity="0.5"><animate attributeName="cy" values="180;130;180" dur="5.5s" repeatCount="indefinite"/></circle>
+    <circle cx="660" cy="140" r="1.8" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="220" cy="150" r="1.8" opacity="0.4"><animate attributeName="opacity" values="0.4;0.05;0.4" dur="4.6s" repeatCount="indefinite"/></circle>
+  </g>
   <g fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5">
-    <circle cx="1060" cy="60" r="120"/>
-    <circle cx="1060" cy="60" r="190"/>
-    <circle cx="1060" cy="60" r="260"/>
+    <circle cx="1070" cy="55" r="120"><animate attributeName="r" values="120;132;120" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="1070" cy="55" r="195"><animate attributeName="r" values="195;208;195" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="1070" cy="55" r="270"/>
   </g>
   <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif">
     <text x="70" y="92" font-size="21" font-weight="700" letter-spacing="6" fill="#ffd25a">SYNTAX STUDIO BD</text>
-    <text x="68" y="168" font-size="64" font-weight="800" fill="#ffffff">Md Golam Rasul</text>
-    <text x="70" y="216" font-size="27" font-weight="500" fill="#e9e4ff">Android &amp; Backend Software Developer</text>
-    <rect x="70" y="242" width="120" height="5" rx="2.5" fill="url(#gold)"/>
-    <text x="70" y="286" font-size="19" fill="#cfc6f5">Java · PHP/MySQL · REST APIs · Automation · Satkhira, Bangladesh</text>
+    <text x="68" y="170" font-size="66" font-weight="800" fill="#ffffff">Md Golam Rasul</text>
+    <text x="70" y="220" font-size="27" font-weight="500" fill="#e9e4ff">Android &amp; Backend Software Developer</text>
+    <rect x="70" y="246" width="120" height="5" rx="2.5" fill="url(#gold)">
+      <animate attributeName="width" values="120;210;120" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="70" y="292" font-size="19" fill="#cfc6f5">Java · PHP/MySQL · REST APIs · Automation · Satkhira, Bangladesh</text>
   </g>
   <g font-family="Consolas, Menlo, monospace" font-weight="700">
-    <text x="980" y="225" font-size="110" fill="#ffffff" fill-opacity="0.92">&lt;/&gt;</text>
+    <text x="975" y="238" font-size="112" fill="#ffffff" fill-opacity="0.94">&lt;/&gt;
+      <animate attributeName="fill-opacity" values="0.94;0.55;0.94" dur="4s" repeatCount="indefinite"/>
+    </text>
   </g>
 </svg>

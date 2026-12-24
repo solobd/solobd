@@ -96,6 +96,14 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=solobd&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" width="100%" />
 </div>
 
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=solobd&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="GitHub Trophies" />
+</div>
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
+</div>
+
 ---
 
 ## 📫 Connect With Me

@@ -6,6 +6,7 @@
 
 [![GitHub followers](https://img.shields.io/github/followers/solobd?style=for-the-badge&logo=github&label=Followers&color=5B21B6)](https://github.com/solobd)
 [![Profile views](https://komarev.com/ghpvc/?username=solobd&style=for-the-badge&color=5B21B6)](https://github.com/solobd)
+[![Portfolio](https://img.shields.io/badge/Portfolio-solobd.github.io-5B21B6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://solobd.github.io)
 
 </div>
 
@@ -26,20 +27,17 @@
 
 | Project | Description | Stack |
 |---|---|---|
+| 💳 [**Syntax Pay**](https://github.com/solobd/Syntax-Pay) | Self-hosted open-source payment verification gateway for bKash, Nagad, Rocket & Upay — Android companion forwards payment SMS, server matches TrxID/amount and fires HMAC-signed webhooks | PHP, MySQL, Java, XML |
 | 📝 [**Personal Notes**](https://solobd.github.io/Personal-Notes/) ([⬇️ Download v1.0.0](https://solobd.github.io/Personal-Notes/PersonalNotes-v1.0.0.apk)) | Private, offline-first notes app with voice notes, PIN/biometric lock, and AES-256 encrypted backup to your own Google Drive | Java, XML, Room, WorkManager |
-| 🏫 [**Biddalok**](https://github.com/solobd/Biddalok) | Offline-first school/madrasah/college management ERP for Bangladesh — 416 tests, Electron desktop + PWA | React, TypeScript, Vite, Electron |
-| 💸 [**MY PAY**](https://github.com/solobd/MY-PAY) | bKash/Nagad SMS collection app with HMAC-SHA256 authenticated server upload | Java, XML, SQLite, PHP API |
-| ⬇️ [**All Downloader**](https://github.com/solobd/All-Downloader) | Android media downloader app | Java, XML |
-| 🐟 [**Fish Sales Accounting**](https://github.com/solobd/Fish-Sales-Accounting) | Bengali fish-weighing and sales accounting calculator | Java, XML |
-| 💳 **Virtual Card Simulation** | Card management simulation system | Java, XML, PHP, MySQL |
-| 📊 **Hello Expense Manager** | Complete expense tracking and management software | Android |
-| 🎓 **SSC_Result_2K26** | SSC result application | Android |
+| 🏫 [**Biddalok**](https://github.com/solobd/Biddalok) | Offline-first school/madrasah/college management ERP for Bangladesh — Electron desktop + PWA | React, TypeScript, Vite, Electron |
+| 🎨 [**UI Design Tool**](https://github.com/solobd/UI-Design-Tool) ([🌐 Live](https://ui-design-tool.vercel.app)) | Sketch Material 3 Expressive screens in the browser | TypeScript |
+| 🐟 [**Fish Sales Accounting**](https://github.com/solobd/Fish-Sales-Accounting) | Bengali fish-weighing and sales accounting calculator | JavaScript |
 
 > 🔒 Client projects are private. Public work above; more on my [repositories page](https://github.com/solobd?tab=repositories).
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack
 
 **Languages**
 
@@ -73,14 +71,6 @@
 
 ---
 
-## 🧰 Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,php,python,cpp,html,css,tailwind,js,mysql,sqlite,androidstudio,git,github,linux&perline=7" alt="Tech stack" />
-</div>
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -90,18 +80,6 @@
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=solobd&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=solobd&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" width="100%" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=solobd&theme=tokyonight&no-frame=true&no-bg=true&column=7" alt="GitHub Trophies" />
-</div>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
 </div>
 
 <div align="center">
@@ -117,7 +95,9 @@
 ## 📫 Connect With Me
 
 - 📧 Email: [syntaxstudiobd@gmail.com](mailto:syntaxstudiobd@gmail.com)
-- 🌐 Facebook: [Syntax Studio BD](https://www.facebook.com/share/1GjKD76Y8Y/)
+- 🌐 Portfolio: [solobd.github.io](https://solobd.github.io)
+- ✍️ dev.to: [@solobd](https://dev.to/solobd)
+- 📘 Facebook: [Syntax Studio BD](https://www.facebook.com/share/1GjKD76Y8Y/)
 - 💬 Open to Android app, PHP/MySQL system, API, and automation work
 
 <div align="center">
